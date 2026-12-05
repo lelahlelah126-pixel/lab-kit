@@ -1,0 +1,11 @@
+{
+  "name": "lab-01",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "hostRequirements": { "cpus": 2 },
+  "postCreateCommand": "bash .devcontainer/bootstrap-lab.sh",
+  "secrets": {
+    "SUPABASE_ACCESS_TOKEN": { "description": "Supabase → Account → Access Tokens" },
+    "SUPABASE_PROJECT_REF": { "description": "Ref project Supabase (opsional, membatasi MCP)" },
+    "GEMINI_API_KEY": { "description": "AI Studio key (fallback Antigravity CLI)" }
+  }
+}
