@@ -2,6 +2,9 @@
   "name": "lab-01",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
   "hostRequirements": { "cpus": 2 },
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": { "version": "latest" }
+  },
   "postCreateCommand": "bash .devcontainer/bootstrap-lab.sh",
   "secrets": {
     "SUPABASE_ACCESS_TOKEN": { "description": "Supabase → Account → Access Tokens" },
