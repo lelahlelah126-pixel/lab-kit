@@ -10,4 +10,4 @@
 - [x] planner — susun `specs/PLAN.md` berisi tugas berurut, kriteria selesai terukur (Vite build, Vitest, 360px, Lighthouse), dan risiko
 - [x] executor — implementasikan halaman Halo + counter + tombol "+1" + 1 test Vitest pada branch `feat/p-000`
 - [x] verifier — (SESI BARU) jalankan build Vite, test Vitest, smoke test 360px, screenshot evidence, cek Lighthouse, dan beri vonis LULUS/GAGAL tanpa menulis fix
-- [ ] scribe — tutup chain: perbarui `handoff/HANDOFF.md` final, `CHANGELOG.md`, dan tambah 1 baris ke `evidence/metrics.csv`
+- [x] scribe — tutup chain: perbarui `handoff/HANDOFF.md` final, `CHANGELOG.md`, dan tambah 1 baris ke `evidence/metrics.csv`
