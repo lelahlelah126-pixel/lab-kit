@@ -9,5 +9,5 @@
 - [x] orchestrator — validasi DoR `specs/p-000.md`, pilih profil S, susun checklist & budget (tidak dihitung batas 6 agent)
 - [x] planner — susun `specs/PLAN.md` berisi tugas berurut, kriteria selesai terukur (Vite build, Vitest, 360px, Lighthouse), dan risiko
 - [x] executor — implementasikan halaman Halo + counter + tombol "+1" + 1 test Vitest pada branch `feat/p-000`
-- [ ] verifier — (SESI BARU) jalankan build Vite, test Vitest, smoke test 360px, screenshot evidence, cek Lighthouse, dan beri vonis LULUS/GAGAL tanpa menulis fix
+- [x] verifier — (SESI BARU) jalankan build Vite, test Vitest, smoke test 360px, screenshot evidence, cek Lighthouse, dan beri vonis LULUS/GAGAL tanpa menulis fix
 - [ ] scribe — tutup chain: perbarui `handoff/HANDOFF.md` final, `CHANGELOG.md`, dan tambah 1 baris ke `evidence/metrics.csv`
